@@ -1,0 +1,107 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,40,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,4,2,2,40,40,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.84,0:00:03.72,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}13{\r} {\c&H00FFFFFF&}YEARS, {\c&H00FFFFFF&}100
+Dialogue: 0,0:00:03.72,0:00:04.26,Default,,0,0,0,,{\c&H00FFFFFF&}13 {\c&H0015F4FF&\fscx112\fscy112}YEARS,{\r} {\c&H00FFFFFF&}100
+Dialogue: 0,0:00:05.18,0:00:05.60,Default,,0,0,0,,{\c&H00FFFFFF&}13 {\c&H00FFFFFF&}YEARS, {\c&H0015F4FF&\fscx112\fscy112}100{\r}
+Dialogue: 0,0:00:05.60,0:00:06.16,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}CRORES{\r} {\c&H00FFFFFF&}BUDGET, {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:06.16,0:00:06.50,Default,,0,0,0,,{\c&H00FFFFFF&}CRORES {\c&H0015F4FF&\fscx112\fscy112}BUDGET,{\r} {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:07.62,0:00:07.84,Default,,0,0,0,,{\c&H00FFFFFF&}CRORES {\c&H00FFFFFF&}BUDGET, {\c&H0015F4FF&\fscx112\fscy112}AND{\r}
+Dialogue: 0,0:00:07.84,0:00:08.08,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}ONE{\r} {\c&H00FFFFFF&}OBSESSION, {\c&H00FFFFFF&}TURNING
+Dialogue: 0,0:00:08.08,0:00:08.62,Default,,0,0,0,,{\c&H00FFFFFF&}ONE {\c&H0015F4FF&\fscx112\fscy112}OBSESSION,{\r} {\c&H00FFFFFF&}TURNING
+Dialogue: 0,0:00:09.44,0:00:09.90,Default,,0,0,0,,{\c&H00FFFFFF&}ONE {\c&H00FFFFFF&}OBSESSION, {\c&H0015F4FF&\fscx112\fscy112}TURNING{\r}
+Dialogue: 0,0:00:09.90,0:00:10.44,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}CULTURE{\r} {\c&H00FFFFFF&}INTO {\c&H00FFFFFF&}MEASURABLE
+Dialogue: 0,0:00:10.44,0:00:10.80,Default,,0,0,0,,{\c&H00FFFFFF&}CULTURE {\c&H0015F4FF&\fscx112\fscy112}INTO{\r} {\c&H00FFFFFF&}MEASURABLE
+Dialogue: 0,0:00:10.80,0:00:11.32,Default,,0,0,0,,{\c&H00FFFFFF&}CULTURE {\c&H00FFFFFF&}INTO {\c&H0015F4FF&\fscx112\fscy112}MEASURABLE{\r}
+Dialogue: 0,0:00:11.32,0:00:12.00,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}GROWTH,{\r} {\c&H00FFFFFF&}FROM {\c&H00FFFFFF&}ORCHESTRATING
+Dialogue: 0,0:00:12.60,0:00:13.04,Default,,0,0,0,,{\c&H00FFFFFF&}GROWTH, {\c&H0015F4FF&\fscx112\fscy112}FROM{\r} {\c&H00FFFFFF&}ORCHESTRATING
+Dialogue: 0,0:00:13.04,0:00:13.90,Default,,0,0,0,,{\c&H00FFFFFF&}GROWTH, {\c&H00FFFFFF&}FROM {\c&H0015F4FF&\fscx112\fscy112}ORCHESTRATING{\r}
+Dialogue: 0,0:00:13.90,0:00:14.42,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}MASSIVE{\r} {\c&H00FFFFFF&}NATIONAL {\c&H00FFFFFF&}CAMPAIGNS
+Dialogue: 0,0:00:14.42,0:00:15.06,Default,,0,0,0,,{\c&H00FFFFFF&}MASSIVE {\c&H0015F4FF&\fscx112\fscy112}NATIONAL{\r} {\c&H00FFFFFF&}CAMPAIGNS
+Dialogue: 0,0:00:15.06,0:00:15.58,Default,,0,0,0,,{\c&H00FFFFFF&}MASSIVE {\c&H00FFFFFF&}NATIONAL {\c&H0015F4FF&\fscx112\fscy112}CAMPAIGNS{\r}
+Dialogue: 0,0:00:15.58,0:00:16.02,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}FOR{\r} {\c&H00FFFFFF&}VIVO {\c&H00FFFFFF&}IPL
+Dialogue: 0,0:00:16.02,0:00:16.36,Default,,0,0,0,,{\c&H00FFFFFF&}FOR {\c&H0015F4FF&\fscx112\fscy112}VIVO{\r} {\c&H00FFFFFF&}IPL
+Dialogue: 0,0:00:16.36,0:00:16.92,Default,,0,0,0,,{\c&H00FFFFFF&}FOR {\c&H00FFFFFF&}VIVO {\c&H0015F4FF&\fscx112\fscy112}IPL{\r}
+Dialogue: 0,0:00:16.92,0:00:17.42,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}AND{\r} {\c&H00FFFFFF&}THE {\c&H00FFFFFF&}FIFA
+Dialogue: 0,0:00:17.42,0:00:17.54,Default,,0,0,0,,{\c&H00FFFFFF&}AND {\c&H0015F4FF&\fscx112\fscy112}THE{\r} {\c&H00FFFFFF&}FIFA
+Dialogue: 0,0:00:17.54,0:00:17.76,Default,,0,0,0,,{\c&H00FFFFFF&}AND {\c&H00FFFFFF&}THE {\c&H0015F4FF&\fscx112\fscy112}FIFA{\r}
+Dialogue: 0,0:00:17.76,0:00:18.10,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}WORLD{\r} {\c&H00FFFFFF&}CUP {\c&H00FFFFFF&}TO
+Dialogue: 0,0:00:18.10,0:00:18.30,Default,,0,0,0,,{\c&H00FFFFFF&}WORLD {\c&H0015F4FF&\fscx112\fscy112}CUP{\r} {\c&H00FFFFFF&}TO
+Dialogue: 0,0:00:18.30,0:00:19.02,Default,,0,0,0,,{\c&H00FFFFFF&}WORLD {\c&H00FFFFFF&}CUP {\c&H0015F4FF&\fscx112\fscy112}TO{\r}
+Dialogue: 0,0:00:19.02,0:00:19.44,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}DRIVING{\r} {\c&H00FFFFFF&}BRAND {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:19.44,0:00:19.84,Default,,0,0,0,,{\c&H00FFFFFF&}DRIVING {\c&H0015F4FF&\fscx112\fscy112}BRAND{\r} {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:19.84,0:00:20.28,Default,,0,0,0,,{\c&H00FFFFFF&}DRIVING {\c&H00FFFFFF&}BRAND {\c&H0015F4FF&\fscx112\fscy112}AND{\r}
+Dialogue: 0,0:00:20.28,0:00:20.58,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}SOCIAL{\r} {\c&H00FFFFFF&}LEADERSHIP {\c&H00FFFFFF&}FOR
+Dialogue: 0,0:00:20.58,0:00:21.04,Default,,0,0,0,,{\c&H00FFFFFF&}SOCIAL {\c&H0015F4FF&\fscx112\fscy112}LEADERSHIP{\r} {\c&H00FFFFFF&}FOR
+Dialogue: 0,0:00:21.04,0:00:21.34,Default,,0,0,0,,{\c&H00FFFFFF&}SOCIAL {\c&H00FFFFFF&}LEADERSHIP {\c&H0015F4FF&\fscx112\fscy112}FOR{\r}
+Dialogue: 0,0:00:21.34,0:00:21.70,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}SAMSUNG{\r} {\c&H00FFFFFF&}AT {\c&H00FFFFFF&}CHEIL,
+Dialogue: 0,0:00:21.70,0:00:21.98,Default,,0,0,0,,{\c&H00FFFFFF&}SAMSUNG {\c&H0015F4FF&\fscx112\fscy112}AT{\r} {\c&H00FFFFFF&}CHEIL,
+Dialogue: 0,0:00:21.98,0:00:22.50,Default,,0,0,0,,{\c&H00FFFFFF&}SAMSUNG {\c&H00FFFFFF&}AT {\c&H0015F4FF&\fscx112\fscy112}CHEIL,{\r}
+Dialogue: 0,0:00:23.06,0:00:23.50,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}ALONG{\r} {\c&H00FFFFFF&}THE {\c&H00FFFFFF&}WAY
+Dialogue: 0,0:00:23.50,0:00:23.72,Default,,0,0,0,,{\c&H00FFFFFF&}ALONG {\c&H0015F4FF&\fscx112\fscy112}THE{\r} {\c&H00FFFFFF&}WAY
+Dialogue: 0,0:00:23.72,0:00:23.92,Default,,0,0,0,,{\c&H00FFFFFF&}ALONG {\c&H00FFFFFF&}THE {\c&H0015F4FF&\fscx112\fscy112}WAY{\r}
+Dialogue: 0,0:00:23.92,0:00:24.38,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}TO{\r} {\c&H00FFFFFF&}GUINNESS {\c&H00FFFFFF&}WORLD
+Dialogue: 0,0:00:24.38,0:00:24.78,Default,,0,0,0,,{\c&H00FFFFFF&}TO {\c&H0015F4FF&\fscx112\fscy112}GUINNESS{\r} {\c&H00FFFFFF&}WORLD
+Dialogue: 0,0:00:24.78,0:00:24.98,Default,,0,0,0,,{\c&H00FFFFFF&}TO {\c&H00FFFFFF&}GUINNESS {\c&H0015F4FF&\fscx112\fscy112}WORLD{\r}
+Dialogue: 0,0:00:24.98,0:00:25.36,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}RECORDS{\r} {\c&H00FFFFFF&}AND {\c&H00FFFFFF&}EFFIE
+Dialogue: 0,0:00:25.36,0:00:26.30,Default,,0,0,0,,{\c&H00FFFFFF&}RECORDS {\c&H0015F4FF&\fscx112\fscy112}AND{\r} {\c&H00FFFFFF&}EFFIE
+Dialogue: 0,0:00:26.30,0:00:26.88,Default,,0,0,0,,{\c&H00FFFFFF&}RECORDS {\c&H00FFFFFF&}AND {\c&H0015F4FF&\fscx112\fscy112}EFFIE{\r}
+Dialogue: 0,0:00:26.88,0:00:27.26,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}AWARDS{\r} {\c&H00FFFFFF&}AND {\c&H00FFFFFF&}CAMPAIGNS
+Dialogue: 0,0:00:27.26,0:00:28.68,Default,,0,0,0,,{\c&H00FFFFFF&}AWARDS {\c&H0015F4FF&\fscx112\fscy112}AND{\r} {\c&H00FFFFFF&}CAMPAIGNS
+Dialogue: 0,0:00:28.68,0:00:29.44,Default,,0,0,0,,{\c&H00FFFFFF&}AWARDS {\c&H00FFFFFF&}AND {\c&H0015F4FF&\fscx112\fscy112}CAMPAIGNS{\r}
+Dialogue: 0,0:00:29.44,0:00:29.72,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}THAT{\r} {\c&H00FFFFFF&}CAPTURED {\c&H00FFFFFF&}THE
+Dialogue: 0,0:00:29.72,0:00:30.20,Default,,0,0,0,,{\c&H00FFFFFF&}THAT {\c&H0015F4FF&\fscx112\fscy112}CAPTURED{\r} {\c&H00FFFFFF&}THE
+Dialogue: 0,0:00:30.20,0:00:30.44,Default,,0,0,0,,{\c&H00FFFFFF&}THAT {\c&H00FFFFFF&}CAPTURED {\c&H0015F4FF&\fscx112\fscy112}THE{\r}
+Dialogue: 0,0:00:30.44,0:00:30.86,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}NATION{\r} {\c&H00FFFFFF&}LIKE {\c&H00FFFFFF&}CHEERING
+Dialogue: 0,0:00:30.86,0:00:31.50,Default,,0,0,0,,{\c&H00FFFFFF&}NATION {\c&H0015F4FF&\fscx112\fscy112}LIKE{\r} {\c&H00FFFFFF&}CHEERING
+Dialogue: 0,0:00:31.50,0:00:32.18,Default,,0,0,0,,{\c&H00FFFFFF&}NATION {\c&H00FFFFFF&}LIKE {\c&H0015F4FF&\fscx112\fscy112}CHEERING{\r}
+Dialogue: 0,0:00:32.18,0:00:32.58,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}NEERAJ{\r} {\c&H00FFFFFF&}CHOPRA {\c&H00FFFFFF&}AT
+Dialogue: 0,0:00:32.58,0:00:33.12,Default,,0,0,0,,{\c&H00FFFFFF&}NEERAJ {\c&H0015F4FF&\fscx112\fscy112}CHOPRA{\r} {\c&H00FFFFFF&}AT
+Dialogue: 0,0:00:33.12,0:00:33.36,Default,,0,0,0,,{\c&H00FFFFFF&}NEERAJ {\c&H00FFFFFF&}CHOPRA {\c&H0015F4FF&\fscx112\fscy112}AT{\r}
+Dialogue: 0,0:00:33.36,0:00:33.48,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}THE{\r} {\c&H00FFFFFF&}PARIS {\c&H00FFFFFF&}2024
+Dialogue: 0,0:00:33.48,0:00:33.82,Default,,0,0,0,,{\c&H00FFFFFF&}THE {\c&H0015F4FF&\fscx112\fscy112}PARIS{\r} {\c&H00FFFFFF&}2024
+Dialogue: 0,0:00:33.82,0:00:34.20,Default,,0,0,0,,{\c&H00FFFFFF&}THE {\c&H00FFFFFF&}PARIS {\c&H0015F4FF&\fscx112\fscy112}2024{\r}
+Dialogue: 0,0:00:34.20,0:00:34.54,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}FOR{\r} {\c&H00FFFFFF&}OLYMPICS. {\c&H00FFFFFF&}TODAY,
+Dialogue: 0,0:00:34.54,0:00:34.96,Default,,0,0,0,,{\c&H00FFFFFF&}FOR {\c&H0015F4FF&\fscx112\fscy112}OLYMPICS.{\r} {\c&H00FFFFFF&}TODAY,
+Dialogue: 0,0:00:35.54,0:00:36.24,Default,,0,0,0,,{\c&H00FFFFFF&}FOR {\c&H00FFFFFF&}OLYMPICS. {\c&H0015F4FF&\fscx112\fscy112}TODAY,{\r}
+Dialogue: 0,0:00:36.82,0:00:37.14,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}MARKETING{\r} {\c&H00FFFFFF&}ISN'T {\c&H00FFFFFF&}JUST
+Dialogue: 0,0:00:37.14,0:00:37.74,Default,,0,0,0,,{\c&H00FFFFFF&}MARKETING {\c&H0015F4FF&\fscx112\fscy112}ISN'T{\r} {\c&H00FFFFFF&}JUST
+Dialogue: 0,0:00:37.74,0:00:38.00,Default,,0,0,0,,{\c&H00FFFFFF&}MARKETING {\c&H00FFFFFF&}ISN'T {\c&H0015F4FF&\fscx112\fscy112}JUST{\r}
+Dialogue: 0,0:00:38.00,0:00:38.36,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}MEDIA{\r} {\c&H00FFFFFF&}BUYING. {\c&H00FFFFFF&}IT'S
+Dialogue: 0,0:00:38.36,0:00:38.76,Default,,0,0,0,,{\c&H00FFFFFF&}MEDIA {\c&H0015F4FF&\fscx112\fscy112}BUYING.{\r} {\c&H00FFFFFF&}IT'S
+Dialogue: 0,0:00:39.44,0:00:39.72,Default,,0,0,0,,{\c&H00FFFFFF&}MEDIA {\c&H00FFFFFF&}BUYING. {\c&H0015F4FF&\fscx112\fscy112}IT'S{\r}
+Dialogue: 0,0:00:39.72,0:00:40.48,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}ALGORITHMIC{\r} {\c&H00FFFFFF&}DISCOVERY, {\c&H00FFFFFF&}SCALING,
+Dialogue: 0,0:00:40.48,0:00:41.14,Default,,0,0,0,,{\c&H00FFFFFF&}ALGORITHMIC {\c&H0015F4FF&\fscx112\fscy112}DISCOVERY,{\r} {\c&H00FFFFFF&}SCALING,
+Dialogue: 0,0:00:41.76,0:00:42.12,Default,,0,0,0,,{\c&H00FFFFFF&}ALGORITHMIC {\c&H00FFFFFF&}DISCOVERY, {\c&H0015F4FF&\fscx112\fscy112}SCALING,{\r}
+Dialogue: 0,0:00:42.54,0:00:42.88,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}ANSWER{\r} {\c&H00FFFFFF&}ENGINE {\c&H00FFFFFF&}OPTIMIZATION,
+Dialogue: 0,0:00:42.88,0:00:43.22,Default,,0,0,0,,{\c&H00FFFFFF&}ANSWER {\c&H0015F4FF&\fscx112\fscy112}ENGINE{\r} {\c&H00FFFFFF&}OPTIMIZATION,
+Dialogue: 0,0:00:43.22,0:00:43.86,Default,,0,0,0,,{\c&H00FFFFFF&}ANSWER {\c&H00FFFFFF&}ENGINE {\c&H0015F4FF&\fscx112\fscy112}OPTIMIZATION,{\r}
+Dialogue: 0,0:00:44.82,0:00:44.98,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}AI{\r} {\c&H00FFFFFF&}SEARCH {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:44.98,0:00:45.60,Default,,0,0,0,,{\c&H00FFFFFF&}AI {\c&H0015F4FF&\fscx112\fscy112}SEARCH{\r} {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:45.60,0:00:46.14,Default,,0,0,0,,{\c&H00FFFFFF&}AI {\c&H00FFFFFF&}SEARCH {\c&H0015F4FF&\fscx112\fscy112}AND{\r}
+Dialogue: 0,0:00:46.14,0:00:46.68,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}CULTURE{\r} {\c&H00FFFFFF&}FOR {\c&H00FFFFFF&}STORYTELLING.
+Dialogue: 0,0:00:46.68,0:00:47.00,Default,,0,0,0,,{\c&H00FFFFFF&}CULTURE {\c&H0015F4FF&\fscx112\fscy112}FOR{\r} {\c&H00FFFFFF&}STORYTELLING.
+Dialogue: 0,0:00:47.00,0:00:47.76,Default,,0,0,0,,{\c&H00FFFFFF&}CULTURE {\c&H00FFFFFF&}FOR {\c&H0015F4FF&\fscx112\fscy112}STORYTELLING.{\r}
+Dialogue: 0,0:00:48.52,0:00:49.42,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}I{\r} {\c&H00FFFFFF&}AM {\c&H00FFFFFF&}UTKARSH
+Dialogue: 0,0:00:49.42,0:00:49.58,Default,,0,0,0,,{\c&H00FFFFFF&}I {\c&H0015F4FF&\fscx112\fscy112}AM{\r} {\c&H00FFFFFF&}UTKARSH
+Dialogue: 0,0:00:49.58,0:00:50.20,Default,,0,0,0,,{\c&H00FFFFFF&}I {\c&H00FFFFFF&}AM {\c&H0015F4FF&\fscx112\fscy112}UTKARSH{\r}
+Dialogue: 0,0:00:50.20,0:00:50.50,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}SAIT,{\r} {\c&H00FFFFFF&}GROWTH {\c&H00FFFFFF&}LEADER,
+Dialogue: 0,0:00:51.08,0:00:51.24,Default,,0,0,0,,{\c&H00FFFFFF&}SAIT, {\c&H0015F4FF&\fscx112\fscy112}GROWTH{\r} {\c&H00FFFFFF&}LEADER,
+Dialogue: 0,0:00:51.24,0:00:51.62,Default,,0,0,0,,{\c&H00FFFFFF&}SAIT, {\c&H00FFFFFF&}GROWTH {\c&H0015F4FF&\fscx112\fscy112}LEADER,{\r}
+Dialogue: 0,0:00:52.44,0:00:52.64,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}BRAND{\r} {\c&H00FFFFFF&}STRATEGIST {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:52.64,0:00:53.42,Default,,0,0,0,,{\c&H00FFFFFF&}BRAND {\c&H0015F4FF&\fscx112\fscy112}STRATEGIST{\r} {\c&H00FFFFFF&}AND
+Dialogue: 0,0:00:53.42,0:00:53.76,Default,,0,0,0,,{\c&H00FFFFFF&}BRAND {\c&H00FFFFFF&}STRATEGIST {\c&H0015F4FF&\fscx112\fscy112}AND{\r}
+Dialogue: 0,0:00:53.76,0:00:54.06,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}BUILDER.{\r} {\c&H00FFFFFF&}LET'S {\c&H00FFFFFF&}CREATE
+Dialogue: 0,0:00:54.06,0:00:55.18,Default,,0,0,0,,{\c&H00FFFFFF&}BUILDER. {\c&H0015F4FF&\fscx112\fscy112}LET'S{\r} {\c&H00FFFFFF&}CREATE
+Dialogue: 0,0:00:55.18,0:00:55.46,Default,,0,0,0,,{\c&H00FFFFFF&}BUILDER. {\c&H00FFFFFF&}LET'S {\c&H0015F4FF&\fscx112\fscy112}CREATE{\r}
+Dialogue: 0,0:00:55.46,0:00:56.08,Default,,0,0,0,,{\c&H0015F4FF&\fscx112\fscy112}WHAT'S{\r} {\c&H00FFFFFF&}NEXT
+Dialogue: 0,0:00:56.08,0:00:56.28,Default,,0,0,0,,{\c&H00FFFFFF&}WHAT'S {\c&H0015F4FF&\fscx112\fscy112}NEXT{\r}

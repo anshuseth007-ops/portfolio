@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utkarsh Seth – UAE & MENA Executive Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:     #0b192c;
+      --navy-2:   #152842;
+      --gold:     #b8860b;
+      --gold-lt:  #fef9e7;
+      --gold-bd:  #f3d57a;
+      --blue:     #1d4ed8;
+      --slate:    #2b3a4a;
+      --muted:    #5a6b7d;
+      --rule:     #e2e8f0;
+      --bg-soft:  #f8fafc;
+    }
+
+    @page {
+      size: A4;
+      margin: 9mm 10mm;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate);
+      background: #ffffff;
+      line-height: 1.4;
+      font-size: 9pt;
+    }
+
+    .page-wrap {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: #ffffff;
+    }
+
+    /* ═══════════════ HERO HEADER ═══════════════ */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #ffffff;
+      padding: 15px 20px;
+      border-radius: 8px 8px 0 0;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .hero-photo {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2.5px solid var(--gold-bd);
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .hero-main { flex: 1; }
+    .hero-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 21pt;
+      letter-spacing: 0.01em;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+    .hero-title {
+      font-size: 8.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--gold-bd);
+      margin-top: 3px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin-top: 7px;
+      font-size: 7.7pt;
+      color: rgba(255,255,255,0.9);
+    }
+    .hero-meta a { color: #ffffff; text-decoration: none; font-weight: 500; }
+    .reloc-pill {
+      display: inline-block;
+      margin-top: 6px;
+      background: rgba(184, 134, 11, 0.22);
+      border: 1px solid rgba(243, 213, 122, 0.55);
+      color: #fef3c7;
+      font-size: 7.3pt;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+    }
+
+    /* ═══════════════ METRICS STRIP ═══════════════ */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--bg-soft);
+      border: 1px solid var(--rule);
+      border-top: none;
+      border-radius: 0 0 8px 8px;
+      margin-bottom: 11px;
+    }
+    .metric {
+      padding: 7px 6px;
+      text-align: center;
+      border-right: 1px solid var(--rule);
+    }
+    .metric:last-child { border-right: none; }
+    .metric-val {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+    .metric-lbl {
+      font-size: 6.6pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* ═══════════════ SECTIONS ═══════════════ */
+    .section { margin-bottom: 10px; }
+    .sec-head {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+      border-bottom: 1.5px solid var(--navy);
+      padding-bottom: 2px;
+    }
+    .sec-head span.accent { color: var(--gold); }
+
+    .summary {
+      font-size: 8.5pt;
+      line-height: 1.45;
+      text-align: justify;
+      color: var(--slate);
+    }
+    .summary strong { color: var(--navy); }
+
+    /* Competencies Grid */
+    .comp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px 12px;
+    }
+    .comp-item {
+      background: var(--bg-soft);
+      border-left: 2.5px solid var(--gold);
+      padding: 4px 8px;
+      font-size: 7.9pt;
+      line-height: 1.35;
+    }
+    .comp-item strong { color: var(--navy); display: block; font-size: 8pt; margin-bottom: 1px; }
+
+    /* Experience */
+    .role-block {
+      margin-bottom: 8px;
+      break-inside: avoid;
+    }
+    .role-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .role-co {
+      font-size: 9.3pt;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .role-loc {
+      font-size: 7.8pt;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .role-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 3px;
+    }
+    .role-title {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: var(--blue);
+    }
+    .role-date {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    ul.bullets {
+      margin-left: 14px;
+    }
+    ul.bullets li {
+      font-size: 8.1pt;
+      line-height: 1.36;
+      margin-bottom: 2.2px;
+      color: var(--slate);
+    }
+    ul.bullets li strong { color: var(--navy); }
+
+    /* Earlier Career / Advisory / Edu / Awards */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      break-inside: avoid;
+    }
+    .card {
+      background: var(--bg-soft);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 6px 9px;
+      font-size: 7.8pt;
+      line-height: 1.36;
+    }
+    .card strong { color: var(--navy); }
+    .award-tag {
+      display: inline-block;
+      background: var(--gold-lt);
+      color: #855800;
+      border: 1px solid var(--gold-bd);
+      font-size: 6.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 1px 5px;
+      border-radius: 3px;
+      margin-bottom: 2px;
+    }
+
+    @media print {
+      body { margin: 0; padding: 0; }
+      .page-wrap { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <!-- HERO HEADER -->
+    <header class="hero">
+      <div class="hero-photo">
+        <img src="../assets/utkarsh_portrait.jpg" alt="Utkarsh Seth">
+      </div>
+      <div class="hero-main">
+        <div class="hero-name">UTKARSH SETH</div>
+        <div class="hero-title">VP / Head of Marketing &amp; Brand Strategy | Omnichannel Growth &amp; AI Pioneer (MENA)</div>
+        <div class="hero-meta">
+          <span>📞 +91 9711133607</span>
+          <span>✉️ <a href="mailto:anshu.seth007@gmail.com">anshu.seth007@gmail.com</a></span>
+          <span>🔗 <a href="https://linkedin.com/in/utkarshseth1">linkedin.com/in/utkarshseth1</a></span>
+          <span>🌐 <a href="https://portfolio-utkarsh-seth.vercel.app">portfolio-utkarsh-seth.vercel.app</a></span>
+        </div>
+        <div class="reloc-pill">
+          📍 Target: Dubai / Abu Dhabi, UAE &nbsp;|&nbsp; Immediate Relocation &nbsp;|&nbsp; Valid Passport &nbsp;|&nbsp; Immediate Availability
+        </div>
+      </div>
+    </header>
+
+    <!-- EXECUTIVE KPI STRIP -->
+    <section class="metrics">
+      <div class="metric">
+        <div class="metric-val">13+ Years</div>
+        <div class="metric-lbl">Brand &amp; Agency Leadership</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">$12M+ / AED 44M+</div>
+        <div class="metric-lbl">Annual Media Directed (₹100Cr+)</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">9× Effie Metals</div>
+        <div class="metric-lbl">2× Gold, 5× Silver + Clio Bronze</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">2× Guinness Records</div>
+        <div class="metric-lbl">350M+ IP Reach &amp; AEO Pioneer</div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE SUMMARY -->
+    <section class="section">
+      <div class="sec-head"><span class="accent">◆</span> Executive Profile</div>
+      <p class="summary">
+        Senior Marketing &amp; Brand Transformation Leader with <strong>13+ years of dual-side experience</strong>—commanding brand strategy, P&amp;L, and agency governance in-house (<strong>Vivo, Micromax</strong>) and directing flagship digital mandates as Account Director for <strong>Samsung</strong> at Cheil. Proven record managing <strong>$12M+ USD (AED 44M+ / ₹100 Cr+) annual media investments</strong>, scaling 15+ member multidisciplinary teams, and launching multi-billion-dollar consumer electronics flagships. Pioneer in <strong>Generative AI Engine Optimization (AEO/GEO)</strong> to capture dominant Share of Model across ChatGPT, Gemini, and Perplexity—blending quantitative media rigour (<strong>6× Google Ads Digital Guru</strong>, <strong>IIT Delhi DMS</strong>) with globally recognized cultural storytelling (<strong>2× Guinness World Records, Clio Sports Bronze, 9× Effie Metals, Shorty Award</strong>).
+      </p>
+    </section>
+
+    <!-- CORE COMPETENCIES -->
+    <section class="section">
+      <div class="sec-head"><span class="accent">◆</span> Core Leadership Capabilities</div>
+      <div class="comp-grid">
+        <div class="comp-item">
+          <strong>Brand Transformation &amp; Omnichannel GTM</strong>
+          Full-funnel brand architecture, flagship product launches, C-suite stakeholder alignment, P&amp;L ownership, and multi-agency governance.
+        </div>
+        <div class="comp-item">
+          <strong>AI-First Discovery (AEO/GEO) &amp; Martech</strong>
+          Enterprise Generative Engine Optimization, structured LLM schemas, Share of Model (SoM) tracking, social listening (Sprinklr, Brandwatch).
+        </div>
+        <div class="comp-item">
+          <strong>Performance Media, ROI &amp; Retail Commerce</strong>
+          $12M+ (AED 44M+) scale bidding, Google Ads (Search, PMax, DV360), Meta CAPI, Marketing Mix Modeling (MMM), e-commerce &amp; loyalty funnels.
+        </div>
+        <div class="comp-item">
+          <strong>Cultural IPs, Sports &amp; Creator Ecosystems</strong>
+          Global sports amplification (Paris Olympics, FIFA World Cup), 350M+ reach gaming/esports IPs, influencer networks, and experiential activations.
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section class="section">
+      <div class="sec-head"><span class="accent">◆</span> Executive Experience</div>
+
+      <div class="role-block">
+        <div class="role-top">
+          <span class="role-co">CHEIL INDIA (Samsung Flagship Account)</span>
+          <span class="role-loc">Gurugram, India</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-title">Account Director – Social, Content &amp; Digital Transformation</span>
+          <span class="role-date">Mar 2023 – Aug 2026</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Enterprise Mandate &amp; Team Leadership:</strong> Directed Samsung’s complete social, content, and digital mandate across Smartphones, TVs, and Consumer Electronics—leading a 15+ member multidisciplinary team and deploying daily media budgets up to <strong>$12K+/day (AED 44K+/day)</strong>.</li>
+          <li><strong>Effie Effectiveness Sweep (9 Metals):</strong> Stewarded 4 flagship mandates winning <strong>2× Gold, 5× Silver, and 1× Bronze at Effie 2025</strong> across influencer marketing, competitive positioning (Galaxy S24), and wearables/education.</li>
+          <li><strong>AI-First Marketing (AEO/GEO) Pioneer:</strong> Engineered enterprise Generative Engine Optimization frameworks for Galaxy S25 &amp; S26 launches—combining structured schemas and niche technical community seeding to secure category-leading Share of Model in ChatGPT, Gemini, and Perplexity.</li>
+          <li><strong>2× Guinness World Records &amp; Clio Sports Bronze:</strong> Spearheaded <em>#WithGalaxy</em> (31,000+ entries, 2 Guinness World Records) and co-produced the Paris Olympics 2024 <em>#IndiaCheersNeeraj</em> film (343K+ organic conversations, <strong>Clio Sports Bronze</strong>).</li>
+          <li><strong>Ecosystem &amp; Creator IPs (#PlayGalaxy):</strong> Scaled multi-season gaming/esports IPs to <strong>350M+ cumulative reach</strong> alongside premium OTT brand integrations.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-top">
+          <span class="role-co">MICROMAX SMARTPHONES (IN Mobiles)</span>
+          <span class="role-loc">Gurugram, India</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-title">Digital Marketing Head – Brand &amp; E-Commerce</span>
+          <span class="role-date">Mar 2021 – Dec 2022</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>C-Suite P&amp;L Ownership:</strong> Reported directly to the CEO on brand equity, commercial pipeline, and customer acquisition targets across digital and marketplace channels.</li>
+          <li><strong>Multi-Agency &amp; Marketplace Governance:</strong> Directed external media, PR, ORM, and creative agencies (Havas Media, PR Pundit); optimized D2C and retail-media conversion funnels on Amazon and Flipkart.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-top">
+          <span class="role-co">SHOWTIME EVENTS</span>
+          <span class="role-loc">New Delhi, India</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-title">Manager – Integrated Digital Marketing</span>
+          <span class="role-date">Jun 2019 – Feb 2021</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Enterprise Accounts &amp; Attribution:</strong> Led omnichannel digital strategy (SEM, SEO, paid social, display) and multi-touch ROI attribution for marquee enterprise brands including <strong>Tata Motors, Johnson &amp; Johnson, and Hero MotoCorp</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-top">
+          <span class="role-co">VIVO SMARTPHONES</span>
+          <span class="role-loc">Gurugram, India</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-title">Assistant Manager – Digital &amp; Brand Marketing</span>
+          <span class="role-date">Jan 2017 – Jan 2019</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>$12M+ (AED 44M+) Annual Media Scale:</strong> Commanded ₹100 Cr+ annual media deployments across marquee global sports properties including <strong>FIFA World Cup 2018</strong>, IPL (Seasons 10 &amp; 11), and ProKabaddi League.</li>
+          <li><strong>Shorty Award Winner (Vivo ViewTube):</strong> Executed dynamic contextual video personalization via Google Director Mix rendering <strong>550+ real-time ad variations</strong>; launched <em>#PerfectFan</em> (500K+ mentions) and <em>#Vivographer</em> (300% engagement lift, 10K+ creators).</li>
+          <li><strong>Flagship GTM &amp; Celebrity Films:</strong> Directed high-production brand films and digital GTM for Vivo NEX, V9, and V11—the brand’s top 3 selling smartphones of 2018.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-top">
+          <span class="role-co">EARLIER CAREER &amp; INDEPENDENT ADVISORY</span>
+          <span class="role-loc">India</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Independent Brand &amp; Growth Advisor — Aquante &amp; Morpatra</strong> <em>(Aug 2026 – Present)</em>: Built 0-to-1 brand positioning, AI-native digital storefronts, and GTM playbooks for two family-backed ventures before transitioning operations to focus full-time on enterprise leadership.</li>
+          <li><strong>World Phone IT Services</strong> <em>(Digital Marketing Lead, Jul 2015 – Dec 2016)</em> &amp; <strong>UCWeb / Alibaba Group</strong> <em>(Social Media &amp; ORM, Feb 2013 – Jun 2015)</em>: Led enterprise Google AdWords/SEO, ORM, and creator communities.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HONOURS & EDUCATION -->
+    <section class="section two-col">
+      <div>
+        <div class="sec-head"><span class="accent">◆</span> Global Recognition</div>
+        <div class="card">
+          <span class="award-tag">International &amp; National Awards</span><br>
+          • <strong>Clio Sports Award (Bronze):</strong> Paris Olympics 2024 film (<em>#IndiaCheersNeeraj</em>)<br>
+          • <strong>2× Guinness World Records:</strong> Largest Smartphone Photo Competition &amp; Online Mosaic<br>
+          • <strong>Effie 2025:</strong> 2× Gold, 5× Silver, 1× Bronze (9 Metals)<br>
+          • <strong>Shorty Award Winner:</strong> Vivo ViewTube Contextual Video Innovation
+        </div>
+      </div>
+      <div>
+        <div class="sec-head"><span class="accent">◆</span> Education &amp; Certifications</div>
+        <div class="card">
+          <span class="award-tag">Executive Credentials</span><br>
+          • <strong>Executive Management Programme (CEP):</strong> Strategic Innovations, Digital Marketing &amp; Business Analytics — <strong>IIT Delhi (DMS)</strong>, 2017<br>
+          • <strong>Google Ads Digital Guru (6× Certified):</strong> Search, PMax, Demand Gen, DV360, Apps, Performance<br>
+          • <strong>BCA (Attended):</strong> Indira Gandhi National Open University (IGNOU)
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

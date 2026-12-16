@@ -1,0 +1,30 @@
+{
+  "theme": "Alex Hormozi / Viral Studio",
+  "resolution": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "typography": {
+    "font_name": "Arial",
+    "font_size": 22,
+    "primary_color": "&H00FFFFFF",
+    "highlight_color": "&H0000FFFF",
+    "outline_color": "&H00000000",
+    "outline_width": 3,
+    "shadow_width": 1,
+    "alignment": 2,
+    "margin_vertical": 380,
+    "max_words_per_line": 4
+  },
+  "audio": {
+    "default_voice": "en-US-ChristopherNeural",
+    "fallback_voice": "en-US-GuyNeural",
+    "ducking_db": -20,
+    "speech_rate": "+10%"
+  },
+  "transitions": {
+    "type": "quick_cut",
+    "zoom_factor": 1.05
+  }
+}

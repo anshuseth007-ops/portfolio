@@ -24,14 +24,6 @@ Pioneer in **Generative AI Engine Optimization (AEO/GEO) and Reddit content seed
 
 ## PROFESSIONAL EXPERIENCE
 
-### **INDEPENDENT BRAND & GROWTH ADVISOR** | Gurgaon, India
-**Venture Incubation — Aquante & Morpatra** | *Aug 2026 – Present*
-* **0-to-1 Brand & Commercial Architecture**: Spearheaded launch strategy, brand positioning, and foundational infrastructure for two distinct ventures: **Aquante** (commercial & industrial water treatment solutions) and **Morpatra** (premium demi-fine jewellery); established supplier agreements, packaging sourcing, and IP/trademark protection.
-* **AI-Native Storefronts & Social Strategy**: Personally architected modern digital storefronts and B2B web infrastructure using AI-assisted full-stack development; established the social-first visual storytelling and creator strategy for Morpatra alongside high-intent B2B inbound funnels and Generative Engine Optimization (GEO) for Aquante.
-* **Operations & Handover**: Structured unit economics, vendor contracts, and fulfillment logistics; transitioned day-to-day operations to dedicated family partners — **100% available for enterprise leadership roles**.
-
----
-
 ### **CHEIL INDIA (Samsung India Account)** | Gurgaon, India
 **Account Director – Social, Content & Digital** | *Mar 2023 – Aug 2026*
 * **Social & Content Strategy Leadership**: Commanded Samsung India's complete social mandate and dedicated team across Smartphones, TVs, and Consumer Electronics — architecting the always-on short-form/Reels engine, creator networks, cultural trendjacking, and real-time social listening (Sprinklr/Brandwatch) that consistently drove industry-leading engagement.
@@ -74,6 +66,13 @@ Pioneer in **Generative AI Engine Optimization (AEO/GEO) and Reddit content seed
   Managed Google AdWords, SEO, and multichannel performance campaigns for enterprise clients.
 * **UCWeb India (Alibaba Group)** | *Social Media Coordinator & ORM* | Feb 2013 – Jun 2015  
   Managed ORM, influencer networks, and social media community for UC Browser India.
+
+---
+
+## ADVISORY & VENTURE PROJECTS
+
+* **Independent Brand & Growth Advisor — Aquante & Morpatra** | *Aug 2026 – Present*  
+  Built 0-to-1 brand positioning, AI-native digital storefronts, and GTM playbooks for two family-backed ventures (**Aquante** commercial water treatment and **Morpatra** demi-fine jewellery); transitioned ongoing operations to family partners to focus full-time on enterprise marketing leadership.
 
 ---
 

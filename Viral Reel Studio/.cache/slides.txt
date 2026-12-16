@@ -1,0 +1,11 @@
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card1.png'
+duration 13.0
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card2.png'
+duration 12.0
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card3.png'
+duration 11.0
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card4.png'
+duration 12.0
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card5.png'
+duration 13.0
+file '/Users/shona/Documents/antigravity/lucid-oppenheimer/Viral Reel Studio/.cache/card5.png'
