@@ -79,7 +79,7 @@ Pioneer in **Generative AI Engine Optimization (AEO/GEO) and Reddit content seed
 ## EDUCATION & EXECUTIVE CREDENTIALS
 
 * **Executive Management Programme in Strategic Innovations, Digital Marketing & Business Analytics (CEP)**  
-  *Department of Management Studies (DMS), Indian Institute of Technology (IIT) Delhi* | 2017
+  *Department of Management Studies (DMS), Indian Institute of Technology (IIT) Delhi* | Jan – Jun 2017 (13 Modules)
 * **Bachelor of Computer Applications (BCA) (Attended)**  
   *Indira Gandhi National Open University (IGNOU)*
 
