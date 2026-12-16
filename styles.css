@@ -220,12 +220,13 @@ body.is-loading {
   }
 }
 
-/* Top-Layer Case Study Modal Dialog (Modern Web Guidance) */
-dialog#case-dialog {
+/* Top-Layer Case Study & Video Screening Modal Dialogs (Modern Web Guidance) */
+dialog#case-dialog,
+dialog#video-dialog {
   margin: auto;
   max-width: min(92vw, 940px);
   width: 100%;
-  max-height: 88dvh;
+  max-height: 90dvh;
   background: var(--bg-surface);
   color: var(--ink-primary);
   border: none;
@@ -239,21 +240,25 @@ dialog#case-dialog {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  dialog#case-dialog {
+  dialog#case-dialog,
+  dialog#video-dialog {
     transform: translateY(18px) scale(0.97);
   }
 }
 
-dialog#case-dialog[open] {
+dialog#case-dialog[open],
+dialog#video-dialog[open] {
   opacity: 1;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  dialog#case-dialog[open] {
+  dialog#case-dialog[open],
+  dialog#video-dialog[open] {
     transform: translateY(0) scale(1);
   }
   @starting-style {
-    dialog#case-dialog[open] {
+    dialog#case-dialog[open],
+    dialog#video-dialog[open] {
       opacity: 0;
       transform: translateY(18px) scale(0.97);
     }
@@ -261,12 +266,14 @@ dialog#case-dialog[open] {
 }
 
 @starting-style {
-  dialog#case-dialog[open] {
+  dialog#case-dialog[open],
+  dialog#video-dialog[open] {
     opacity: 0;
   }
 }
 
-dialog#case-dialog::backdrop {
+dialog#case-dialog::backdrop,
+dialog#video-dialog::backdrop {
   background-color: rgba(9, 9, 11, 0);
   transition-property: background-color, display, overlay;
   transition-duration: 0.32s;
@@ -274,21 +281,40 @@ dialog#case-dialog::backdrop {
   transition-behavior: allow-discrete;
 }
 
-dialog#case-dialog[open]::backdrop {
+dialog#case-dialog[open]::backdrop,
+dialog#video-dialog[open]::backdrop {
   background-color: rgba(9, 9, 11, 0.88);
 }
 
 @starting-style {
-  dialog#case-dialog[open]::backdrop {
+  dialog#case-dialog[open]::backdrop,
+  dialog#video-dialog[open]::backdrop {
     background-color: rgba(9, 9, 11, 0);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   dialog#case-dialog,
-  dialog#case-dialog::backdrop {
+  dialog#case-dialog::backdrop,
+  dialog#video-dialog,
+  dialog#video-dialog::backdrop {
     transition-duration: 0.08s;
   }
+}
+
+.screening-stage-yt {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #09090b;
+}
+
+.screening-stage-ig {
+  height: min(64dvh, 620px);
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
+  background: #09090b;
 }
 
 :focus-visible {

@@ -7,7 +7,7 @@ const samsungCampaigns = [
     date: "October 2024",
     category: "Smartphones / Influencer Marketing",
     award: "Effie Gold 2025",
-    url: "https://samsung.com",
+    url: "https://www.instagram.com/samsungindia/reel/DBu8soMs_HY/",
     highlight: "Gold Effie winner: Mobilized grassroots village creators instead of Tier-1 influencers."
   },
   {
@@ -23,8 +23,8 @@ const samsungCampaigns = [
     date: "January 2024",
     category: "Smartphones / AI Launch",
     award: "2x Effie Silver 2025",
-    url: "https://afaqs.com",
-    highlight: "2x Silver Effie winner: Search hijacking and comparative positioning driving iOS switchers."
+    url: "https://www.instagram.com/samsungindia/reel/C40S_02KWuA/",
+    highlight: "2x Silver Effie winner: Search hijacking and Circle to Search cultural film (297M IG views)."
   },
   {
     campaign_name: "Galaxy Watch Series 'Stress Tests on Primetime'",
@@ -39,15 +39,15 @@ const samsungCampaigns = [
     date: "July–August 2024",
     category: "Brand / Sports IP",
     award: "Clio Sports Bronze",
-    url: "https://samsung.com",
-    highlight: "Clio Sports Bronze: 120s film rallying the nation for Neeraj Chopra at Paris Olympics 2024."
+    url: "https://www.instagram.com/samsungindia/reel/C9pcggdpbfD/",
+    highlight: "Clio Sports Bronze: Film rallying the nation for Neeraj Chopra at Paris Olympics 2024 (4.9M IG views)."
   },
   {
     campaign_name: "India #WithGalaxy Photography Challenge",
     date: "January 2024 – 2026",
     category: "Smartphones / Cultural IP",
     award: "2x Guinness Records",
-    url: "https://samsung.com",
+    url: "https://www.youtube.com/watch?v=rckPQNlX5Cs",
     highlight: "Two Guinness World Records with filmmaker Kabir Khan and 31,000+ creator submissions."
   },
   {
@@ -55,16 +55,16 @@ const samsungCampaigns = [
     date: "2023–2026 (4 Seasons)",
     category: "Gaming / Youth IP",
     award: "350M+ Reach",
-    url: "https://samsung.com",
+    url: "https://www.youtube.com/watch?v=Anu50STLrNY",
     highlight: "Flagship gaming IP headlined by CarryMinati, Techno Gamerz, and national esports rosters."
   },
   {
     campaign_name: "TVF Panchayat & Permanent Roommates Integrations",
-    date: "2024",
+    date: "2024–2025",
     category: "Entertainment / Content IP",
     award: "Cult Viral Recall",
-    url: "https://theviralfever.com",
-    highlight: "Native episodic sketches in Phulera village with Prahlad, Vikas, and Binod."
+    url: "https://www.youtube.com/watch?v=Fl-S_Iec0Fs",
+    highlight: "Native episodic sketches in Phulera village with Vikas (11.8M IG views) & Permanent Roommates."
   },
   {
     campaign_name: "Galaxy Z Fold8 & Prime Video Partnership",
@@ -98,8 +98,8 @@ const samsungCampaigns = [
     campaign_name: "Care for Clean India – Make the Invisible Visible",
     date: "June 2026",
     category: "Sustainability / CSR",
-    url: "https://samsung.com",
-    highlight: "Environmental initiative highlighting microscopic air and water filtration."
+    url: "https://www.instagram.com/samsungindia/reel/DZCnOZQCRe7/",
+    highlight: "World Environment Day E-Waste India campaign reaching 35.2M views on Instagram."
   },
   {
     campaign_name: "Galaxy M17e 5G Flagship Launch",
@@ -134,8 +134,8 @@ const samsungCampaigns = [
     campaign_name: "Galaxy F36 5G 'India! Go Hi-FAI'",
     date: "August 2025",
     category: "Smartphones / Gen Z",
-    url: "https://monumentum.in",
-    highlight: "Youth-centric Flipkart exclusive launch activating college ambassadors and creators."
+    url: "https://www.instagram.com/samsungindia/reel/DNVwN0st7qb/",
+    highlight: "Youth-centric India campaign across Bhilai & Begusarai reaching 9.3M Instagram views."
   },
   {
     campaign_name: "Big Celebration, Bigger Screen",
@@ -176,8 +176,8 @@ const samsungCampaigns = [
     campaign_name: "Back to Campus 'Show Them How It's Done'",
     date: "June 2024",
     category: "Galaxy Ecosystem / Youth",
-    url: "https://exchange4media.com",
-    highlight: "Student creator campaign demonstrating multi-device workflows across Tab, Book, and Phone."
+    url: "https://www.youtube.com/watch?v=lF32phB3t-0",
+    highlight: "Student creator campaign demonstrating multi-device workflows (18.4M YouTube views)."
   },
   {
     campaign_name: "India on Watch / World On My Watch",
@@ -204,8 +204,8 @@ const samsungCampaigns = [
     campaign_name: "Galaxy Z Flip5 & Z Fold5 'Flip Side'",
     date: "November 2023",
     category: "Smartphones / Foldables",
-    url: "https://exchange4media.com",
-    highlight: "Viral dance challenge and experiential booths across luxury malls."
+    url: "https://www.instagram.com/samsungindia/reel/CzDW2R1NHJ8/",
+    highlight: "Celebrity & creator launch featuring Kiara Advani, Varun Dhawan & Neeraj Chopra."
   },
   {
     campaign_name: "Affordable Tech Upgrades & Exchange Campaign",
@@ -226,15 +226,177 @@ const samsungCampaigns = [
     campaign_name: "Galaxy A14 5G 'Awesome is for Everyone'",
     date: "June 2023",
     category: "Smartphones",
-    url: "https://afaqs.com",
-    highlight: "Mass democratization of 5G, becoming India's #1 shipped 5G smartphone model."
+    url: "https://www.instagram.com/samsungindia/reel/CwKEhJdNoEo/",
+    highlight: "Voice Focus baraat cultural film ('Shor, no more') driving India's #1 shipped 5G phone."
   },
   {
     campaign_name: "Solve for Tomorrow Season 2",
     date: "April–December 2023",
     category: "CSR / Youth Innovation",
-    url: "https://samsung.com",
+    url: "https://www.instagram.com/samsungindia/reel/CqYYQu7NCkl/",
     highlight: "Pan-India youth innovation competition with IIT Delhi mentoring young problem solvers."
+  }
+];
+
+const samsungFilmShowcase = [
+  // Galaxy S Series (4)
+  {
+    id: "s24-qutub",
+    title: "Galaxy S24 Ultra — Marigold & Qutub Minar (Circle to Search)",
+    series: "S Series",
+    modelTag: "Galaxy S24 Ultra",
+    platform: "Instagram",
+    reelCode: "C40S_02KWuA",
+    url: "https://www.instagram.com/samsungindia/reel/C40S_02KWuA/",
+    views: "297M IG Views",
+    date: "Mar 2024",
+    talent: "New Delhi · On-Location",
+    hook: "Circle to Search demonstrated locally against marigold flowers and Qutub Minar, becoming Samsung India’s most-viewed S-series reel."
+  },
+  {
+    id: "s24-mr-nri",
+    title: "Galaxy S24 Ultra — “Mr. NRI” × Galaxy AI",
+    series: "S Series",
+    modelTag: "Galaxy S24 Ultra",
+    platform: "Instagram",
+    reelCode: "DBO_CxQC4Nf",
+    url: "https://www.instagram.com/samsungindia/reel/DBO_CxQC4Nf/",
+    views: "59.3M IG Views",
+    date: "Oct 2024",
+    talent: "Indian Cultural Character",
+    hook: "Culturally rooted Indian character narrative dramatizing real-world Galaxy AI capabilities for festive buyers."
+  },
+  {
+    id: "s25-festive",
+    title: "Galaxy S25 Ultra — Festive Styling Tips",
+    series: "S Series",
+    modelTag: "Galaxy S25 Ultra",
+    platform: "YouTube",
+    videoId: "ANxkeQ_i8WM",
+    url: "https://www.youtube.com/watch?v=ANxkeQ_i8WM",
+    views: "29.3M YT Views",
+    date: "Oct 2025",
+    talent: "Indian Festive Cast",
+    hook: "High-reach Indian festive film integrating Galaxy AI camera & styling prompts into ethnic wardrobe moments."
+  },
+  {
+    id: "s26-sourav",
+    title: "Galaxy S26 Ultra — Sourav Joshi Privacy Display (Hindi)",
+    series: "S Series",
+    modelTag: "Galaxy S26 Ultra",
+    platform: "Instagram",
+    reelCode: "DWJXw_JkYn7",
+    url: "https://www.instagram.com/samsungindia/reel/DWJXw_JkYn7/",
+    views: "25.3M IG Views",
+    date: "Mar 2026",
+    talent: "Sourav Joshi · Hindi",
+    hook: "Creator-native Hindi comedy sketch launching Privacy Display on Galaxy S26 Ultra at massive regional scale."
+  },
+  // Galaxy Z Series (4)
+  {
+    id: "z-bkc",
+    title: "Galaxy Z Fold7 & Flip7 — #SamsungBKC Jio World Plaza",
+    series: "Z Series",
+    modelTag: "Z Fold7 & Flip7",
+    platform: "Instagram",
+    reelCode: "DMPv0wZsoNJ",
+    url: "https://www.instagram.com/samsungindia/reel/DMPv0wZsoNJ/",
+    views: "8.1M IG Views",
+    date: "Jul 2025",
+    talent: "Mumbai Flagship Store",
+    hook: "Shot on-site at Samsung BKC Jio World Plaza to turn flagship foldable hands-on retail into social desire."
+  },
+  {
+    id: "z-neeraj",
+    title: "Galaxy Z Fold6 — #IndiaCheersNeeraj (Paris Olympics)",
+    series: "Z Series",
+    modelTag: "Galaxy Z Fold6",
+    platform: "Instagram",
+    reelCode: "C9pcggdpbfD",
+    url: "https://www.instagram.com/samsungindia/reel/C9pcggdpbfD/",
+    views: "4.9M IG Views",
+    date: "Jul 2024",
+    talent: "Neeraj Chopra · Clio Bronze",
+    hook: "Co-produced Olympic rallying cry pairing Neeraj Chopra’s discipline with Galaxy Z Fold6 AI; 343K+ organic conversations."
+  },
+  {
+    id: "z-holi",
+    title: "Galaxy Z Flip5 — Holi FlexCam Celebration",
+    series: "Z Series",
+    modelTag: "Galaxy Z Flip5",
+    platform: "Instagram",
+    reelCode: "C4xw1amv5Bv",
+    url: "https://www.instagram.com/samsungindia/reel/C4xw1amv5Bv/",
+    views: "4.2M IG Views",
+    date: "Mar 2024",
+    talent: "Indian Holi Film",
+    hook: "Hands-free FlexCam & IPX8 water-resistance storytelling rooted in Indian Holi festivities."
+  },
+  {
+    id: "z-playgalaxy",
+    title: "#PlayGalaxy Cup — Galaxy Z Fold Edition 2024",
+    series: "Z Series",
+    modelTag: "Galaxy Z Fold6",
+    platform: "YouTube",
+    videoId: "Anu50STLrNY",
+    url: "https://www.youtube.com/watch?v=Anu50STLrNY",
+    views: "582K YT Views",
+    date: "Jul 2024",
+    talent: "Techno Gamerz, Mythpat & S8UL",
+    hook: "Flagship BGMI tournament livestream anchoring the 4-season, 350M+ reach #PlayGalaxy gaming IP."
+  },
+  // Brand & Cultural (4)
+  {
+    id: "brand-ewaste",
+    title: "World Environment Day — India E-Waste Film",
+    series: "Brand & Cultural",
+    modelTag: "Brand Purpose · CSR",
+    platform: "Instagram",
+    reelCode: "DZCnOZQCRe7",
+    url: "https://www.instagram.com/samsungindia/reel/DZCnOZQCRe7/",
+    views: "35.2M IG Views",
+    date: "Jun 2026",
+    talent: "Indian Household Cast",
+    hook: "High-reach sustainability story driving responsible e-waste recycling across Indian households."
+  },
+  {
+    id: "brand-ecosystem",
+    title: "Galaxy Ecosystem — Show Them How It’s Done (Ep 2)",
+    series: "Brand & Cultural",
+    modelTag: "Galaxy Ecosystem",
+    platform: "YouTube",
+    videoId: "lF32phB3t-0",
+    url: "https://www.youtube.com/watch?v=lF32phB3t-0",
+    views: "18.4M YT Views",
+    date: "Jun 2024",
+    talent: "Indian Campus Creator",
+    hook: "College classroom narrative showcasing connected Galaxy AI workflows between students and creators."
+  },
+  {
+    id: "brand-panchayat",
+    title: "Galaxy A16 5G × Panchayat (“Vikas” / Eenta Phones)",
+    series: "Brand & Cultural",
+    modelTag: "TVF Panchayat · A16",
+    platform: "Instagram",
+    reelCode: "DBu8soMs_HY",
+    url: "https://www.instagram.com/samsungindia/reel/DBu8soMs_HY/",
+    views: "11.8M IG Views",
+    date: "Oct 2024",
+    talent: "Chandan Roy · Phulera",
+    hook: "Native heartland humour integrating Galaxy A16 5G alongside Effie Gold grassroots social proof."
+  },
+  {
+    id: "brand-withgalaxy",
+    title: "India #WithGalaxy — Kabir Khan Movement",
+    series: "Brand & Cultural",
+    modelTag: "2x Guinness Records",
+    platform: "YouTube",
+    videoId: "rckPQNlX5Cs",
+    url: "https://www.youtube.com/watch?v=rckPQNlX5Cs",
+    views: "31K+ Entries",
+    date: "Jan 2026",
+    talent: "Kabir Khan · 30+ Creators",
+    hook: "Pan-India smartphone photography movement culminating in two official Guinness World Records."
   }
 ];
 
@@ -244,10 +406,11 @@ const flagshipCaseStudies = {
     title: "#IndiaCheersNeeraj x Galaxy AI",
     award: "Clio Sports Bronze Award (Direction & Editing)",
     image: "assets/campaigns/neeraj_olympics.jpg",
+    videoShowcaseId: "z-neeraj",
     metricPrimary: "343K+",
     metricPrimaryLabel: "Organic Conversations",
-    metricSecondary: "120s",
-    metricSecondaryLabel: "Theatrical & Digital Film",
+    metricSecondary: "4.9M",
+    metricSecondaryLabel: "Verified IG Reel Views",
     summary: "Co-produced and amplified the 120-second film rallying India behind Olympic javelin champion Neeraj Chopra, pairing his training discipline with Galaxy Z Fold6 & Z Flip6 AI capabilities.",
     strategy: [
       "Unified cinema, social-first vertical edits, and real-time Olympic moment marketing into one cultural campaign.",
@@ -276,6 +439,7 @@ const flagshipCaseStudies = {
     title: "India #WithGalaxy Movement",
     award: "2x Guinness World Records",
     image: "assets/campaigns/with_galaxy_mosaic.jpg",
+    videoShowcaseId: "brand-withgalaxy",
     metricPrimary: "31,000+",
     metricPrimaryLabel: "Verified Creator Entries",
     metricSecondary: "2x",
@@ -292,15 +456,16 @@ const flagshipCaseStudies = {
     title: "Panchayat (Phulera) x Samsung",
     award: "Cult Viral Recall · Galaxy A16 5G",
     image: "assets/campaigns/tvf_panchayat.jpg",
-    metricPrimary: "Phulera",
-    metricPrimaryLabel: "Native Episodic Sketches",
+    videoShowcaseId: "brand-panchayat",
+    metricPrimary: "11.8M",
+    metricPrimaryLabel: "Verified IG Reel Views",
     metricSecondary: "2x Gold",
     metricSecondaryLabel: "Effie 2025 Ecosystem",
     summary: "Co-produced native branded episodic sketches with Prahlad (Faisal Malik), Vikas (Chandan Roy), and Binod (Ashok Pathak) in Phulera village, alongside Permanent Roommates integrations.",
     strategy: [
       "Embedded Samsung Galaxy devices into heartland humor and character-driven dialogue rather than disruptive ad breaks.",
       "Complemented the Effie Gold-winning Galaxy A16 5G grassroots strategy ('Small Village Out-influenced the Influencers').",
-      "Achieved massive organic shareability across YouTube, Instagram Reels, and WhatsApp communities."
+      "Achieved 11.8M+ IG views on the Vikas integration alone across YouTube, Instagram Reels, and WhatsApp communities."
     ]
   },
   playgalaxy: {
@@ -308,10 +473,11 @@ const flagshipCaseStudies = {
     title: "#PlayGalaxy Esports Flagship",
     award: "350M+ Cumulative Reach",
     image: "assets/campaigns/play_galaxy_esports.jpg",
+    videoShowcaseId: "z-playgalaxy",
     metricPrimary: "350M+",
     metricPrimaryLabel: "Digital Reach (4 Seasons)",
-    metricSecondary: "₹10L+/day",
-    metricSecondaryLabel: "Peak Media Velocity",
+    metricSecondary: "582K+",
+    metricSecondaryLabel: "Z Fold Cup YT Views",
     summary: "Co-led and scaled Samsung India's flagship annual mobile gaming IP across four consecutive seasons, headlined by CarryMinati, Techno Gamerz, and India's top competitive rosters.",
     strategy: [
       "Showcased Galaxy chipset thermals, vapor-chamber cooling, and 120Hz AMOLED responsiveness under live tournament pressure.",
@@ -626,6 +792,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const dialogSummary = document.getElementById('dialog-summary');
   const dialogStrategy = document.getElementById('dialog-strategy');
   const dialogCloseBtn = document.getElementById('dialog-close-btn');
+  const dialogVideoAction = document.getElementById('dialog-video-action');
+  const dialogWatchBtn = document.getElementById('dialog-watch-btn');
+  let activeCaseVideoId = null;
 
   let supportsDisplayTransition;
   function canTransitionDisplay() {
@@ -647,7 +816,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay();
   }
 
-  async function closeTopLayer(element) {
+  async function closeTopLayer(element, onAfterClose) {
     if (!element) return;
     if (!supportsTopLayerExit()) {
       element.setAttribute('data-closing', '');
@@ -662,6 +831,30 @@ document.addEventListener('DOMContentLoaded', () => {
       element.removeAttribute('data-closing');
     }
     element.close();
+    if (typeof onAfterClose === 'function') onAfterClose();
+  }
+
+  function bindTopLayerClose(dialogEl, closeBtnEl, onAfterClose) {
+    if (!dialogEl) return;
+    if (closeBtnEl) {
+      closeBtnEl.addEventListener('click', () => closeTopLayer(dialogEl, onAfterClose));
+    }
+    dialogEl.addEventListener('cancel', (e) => {
+      e.preventDefault();
+      closeTopLayer(dialogEl, onAfterClose);
+    });
+    dialogEl.addEventListener('close', () => {
+      if (typeof onAfterClose === 'function') onAfterClose();
+    });
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      dialogEl.addEventListener('click', (e) => {
+        if (e.target !== dialogEl) return;
+        const rect = dialogEl.getBoundingClientRect();
+        const inside = rect.top <= e.clientY && e.clientY <= rect.top + rect.height &&
+                       rect.left <= e.clientX && e.clientX <= rect.left + rect.width;
+        if (!inside) closeTopLayer(dialogEl, onAfterClose);
+      });
+    }
   }
 
   function openCaseStudy(id) {
@@ -682,6 +875,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (dialogStrategy) {
       dialogStrategy.innerHTML = data.strategy.map((pt) => `<li class="flex gap-3"><span class="text-[#ff4d29]">→</span><span>${pt}</span></li>`).join('');
     }
+    activeCaseVideoId = data.videoShowcaseId || null;
+    if (dialogVideoAction) {
+      dialogVideoAction.classList.toggle('hidden', !activeCaseVideoId);
+    }
     caseDialog.showModal();
   }
 
@@ -691,22 +888,188 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  if (dialogCloseBtn && caseDialog) {
-    dialogCloseBtn.addEventListener('click', () => closeTopLayer(caseDialog));
-    caseDialog.addEventListener('cancel', (e) => {
-      e.preventDefault();
-      closeTopLayer(caseDialog);
-    });
-    if (!('closedBy' in HTMLDialogElement.prototype)) {
-      caseDialog.addEventListener('click', (e) => {
-        if (e.target !== caseDialog) return;
-        const rect = caseDialog.getBoundingClientRect();
-        const inside = rect.top <= e.clientY && e.clientY <= rect.top + rect.height &&
-                       rect.left <= e.clientX && e.clientX <= rect.left + rect.width;
-        if (!inside) closeTopLayer(caseDialog);
-      });
+  bindTopLayerClose(caseDialog, dialogCloseBtn);
+
+  // -------------------------------------------------------
+  // 5B. Selected Films & Reels Showcase + Screening Modal
+  // -------------------------------------------------------
+  const videoGrid = document.getElementById('video-showcase-grid');
+  const videoSeriesPills = document.querySelectorAll('[data-video-series]');
+  const videoPlatformPills = document.querySelectorAll('[data-video-platform]');
+  const videoDialog = document.getElementById('video-dialog');
+  const videoDialogTag = document.getElementById('video-dialog-tag');
+  const videoDialogTitle = document.getElementById('video-dialog-title');
+  const videoDialogStage = document.getElementById('video-dialog-stage');
+  const videoDialogViews = document.getElementById('video-dialog-views');
+  const videoDialogDate = document.getElementById('video-dialog-date');
+  const videoDialogTalent = document.getElementById('video-dialog-talent');
+  const videoDialogHook = document.getElementById('video-dialog-hook');
+  const videoDialogExternal = document.getElementById('video-dialog-external');
+  const videoDialogCloseBtn = document.getElementById('video-dialog-close-btn');
+
+  let activeVideoSeries = 'all';
+  let activeVideoPlatform = 'all';
+
+  function openScreeningRoom(itemId) {
+    const item = samsungFilmShowcase.find((v) => v.id === itemId);
+    if (!item || !videoDialog || !videoDialogStage) return;
+
+    if (videoDialogTag) videoDialogTag.textContent = `${item.platform} · ${item.series} · ${item.modelTag}`;
+    if (videoDialogTitle) videoDialogTitle.textContent = item.title;
+    if (videoDialogViews) videoDialogViews.textContent = item.views;
+    if (videoDialogDate) videoDialogDate.textContent = item.date;
+    if (videoDialogTalent) videoDialogTalent.textContent = item.talent;
+    if (videoDialogHook) videoDialogHook.textContent = item.hook;
+    if (videoDialogExternal) {
+      videoDialogExternal.href = item.url;
+      videoDialogExternal.textContent = `Open on ${item.platform} ↗`;
     }
+
+    if (item.platform === 'YouTube' && item.videoId) {
+      videoDialogStage.className = 'screening-stage-yt overflow-hidden';
+      videoDialogStage.innerHTML = `<iframe class="w-full h-full border-0" src="https://www.youtube-nocookie.com/embed/${item.videoId}?autoplay=1&rel=0" title="${item.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    } else if (item.platform === 'Instagram' && item.reelCode) {
+      videoDialogStage.className = 'screening-stage-ig overflow-hidden';
+      videoDialogStage.innerHTML = `<iframe class="w-full h-full border-0 bg-[#09090b]" src="https://www.instagram.com/reel/${item.reelCode}/embed/" title="${item.title}" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    }
+
+    videoDialog.showModal();
   }
+
+  function clearScreeningStage() {
+    if (videoDialogStage) videoDialogStage.innerHTML = '';
+  }
+
+  bindTopLayerClose(videoDialog, videoDialogCloseBtn, clearScreeningStage);
+
+  if (dialogWatchBtn) {
+    dialogWatchBtn.addEventListener('click', async () => {
+      const targetId = activeCaseVideoId;
+      if (!targetId) return;
+      await closeTopLayer(caseDialog);
+      openScreeningRoom(targetId);
+    });
+  }
+
+  function updateShowcasePills() {
+    videoSeriesPills.forEach((pill) => {
+      const active = pill.getAttribute('data-video-series') === activeVideoSeries;
+      pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+      pill.classList.toggle('bg-[#f4f2ed]', active);
+      pill.classList.toggle('text-[#09090b]', active);
+      pill.classList.toggle('bg-[#09090b]', !active);
+      pill.classList.toggle('text-[#d6d4ce]', !active);
+    });
+    videoPlatformPills.forEach((pill) => {
+      const active = pill.getAttribute('data-video-platform') === activeVideoPlatform;
+      pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+      pill.classList.toggle('bg-[#ff4d29]', active);
+      pill.classList.toggle('text-[#09090b]', active);
+      pill.classList.toggle('bg-[#09090b]', !active);
+      pill.classList.toggle('text-[#d6d4ce]', !active);
+    });
+  }
+
+  function renderFilmShowcase() {
+    if (!videoGrid) return;
+    const filtered = samsungFilmShowcase.filter((item) => {
+      const okSeries = activeVideoSeries === 'all' || item.series === activeVideoSeries;
+      const okPlat = activeVideoPlatform === 'all' || item.platform === activeVideoPlatform;
+      return okSeries && okPlat;
+    });
+
+    if (filtered.length === 0) {
+      videoGrid.innerHTML = `
+        <div class="col-span-full py-12 text-center bg-[#09090b] text-[#d6d4ce] space-y-4">
+          <p>No films match that series and platform combination.</p>
+          <button type="button" id="reset-video-filters" class="px-5 py-2.5 bg-[#ff4d29] text-[#09090b] font-bold text-sm">Show All 12 Films</button>
+        </div>
+      `;
+      document.getElementById('reset-video-filters')?.addEventListener('click', () => {
+        activeVideoSeries = 'all';
+        activeVideoPlatform = 'all';
+        updateShowcasePills();
+        renderFilmShowcase();
+      });
+      return;
+    }
+
+    videoGrid.innerHTML = filtered.map((item) => {
+      const isYT = item.platform === 'YouTube';
+      const posterHtml = isYT
+        ? `<img src="https://i.ytimg.com/vi/${item.videoId}/hqdefault.jpg" alt="${item.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+           <div class="absolute inset-0 bg-gradient-to-t from-[#09090b]/90 via-[#09090b]/25 to-transparent"></div>`
+        : `<div class="w-full h-full p-5 pt-4 flex flex-col justify-between bg-gradient-to-br from-[#1a1a22] via-[#121217] to-[#09090b]">
+             <div class="flex items-center justify-end text-xs font-bold tracking-wider uppercase text-[#d4af37]">
+               <span>${item.modelTag}</span>
+             </div>
+             <div class="space-y-1 pr-28">
+               <div class="text-3xl sm:text-4xl font-black tracking-tight text-[#f4f2ed] group-hover:text-[#ff4d29] transition-colors">${item.views}</div>
+               <div class="text-xs font-bold uppercase tracking-wider text-[#9e9da6]">${item.talent}</div>
+             </div>
+           </div>`;
+
+      return `
+        <article class="bg-[#09090b] flex flex-col justify-between group overflow-hidden">
+          <button type="button" data-screen-id="${item.id}" data-cursor="Watch" class="text-left flex-1 flex flex-col focus-visible:outline-none">
+            <div class="aspect-[16/10] w-full relative overflow-hidden bg-[#1a1a22]">
+              ${posterHtml}
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2.5 py-1 text-xs font-bold ${isYT ? 'bg-[#ff4d29] text-[#09090b]' : 'bg-[#f4f2ed] text-[#09090b]'}">${item.platform}</span>
+                <span class="px-2.5 py-1 text-xs font-bold bg-[#09090b]/90 text-[#d6d4ce]">${item.series}</span>
+              </div>
+              <div class="absolute bottom-3 right-3 px-3 py-1.5 bg-[#09090b]/90 group-hover:bg-[#ff4d29] group-hover:text-[#09090b] text-xs font-bold transition-colors">
+                ▶ ${isYT ? 'Play Film' : 'Screen Reel'}
+              </div>
+              ${isYT ? `<div class="absolute bottom-3 left-3 text-sm font-black text-[#f4f2ed]">${item.views}</div>` : ''}
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-2 flex-1">
+              <div class="flex items-center justify-between text-xs font-bold text-[#9e9da6]">
+                <span>${item.modelTag}</span>
+                <span>${item.date}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-black leading-snug text-[#f4f2ed] group-hover:text-[#ff4d29] transition-colors">${item.title}</h3>
+              <p class="text-sm text-[#d6d4ce] leading-relaxed">${item.hook}</p>
+            </div>
+          </button>
+
+          <div class="px-5 sm:px-6 pb-5 pt-2 flex items-center justify-between text-xs font-bold bg-[#121217]/50">
+            <button type="button" data-screen-id="${item.id}" class="text-[#ff4d29] hover:text-[#f4f2ed] py-2 transition-colors">
+              Open Screening Room ▶
+            </button>
+            <a href="${item.url}" target="_blank" rel="noopener" class="text-[#9e9da6] hover:text-[#f4f2ed] py-2 transition-colors">
+              Direct Link ↗
+            </a>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    videoGrid.querySelectorAll('[data-screen-id]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openScreeningRoom(btn.getAttribute('data-screen-id'));
+      });
+    });
+  }
+
+  videoSeriesPills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      activeVideoSeries = pill.getAttribute('data-video-series') || 'all';
+      updateShowcasePills();
+      renderFilmShowcase();
+    });
+  });
+
+  videoPlatformPills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      activeVideoPlatform = pill.getAttribute('data-video-platform') || 'all';
+      updateShowcasePills();
+      renderFilmShowcase();
+    });
+  });
+
+  renderFilmShowcase();
 
   // -------------------------------------------------------
   // 6. Interactive AEO / GEO & Reddit Ingestion Simulator
