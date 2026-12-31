@@ -496,6 +496,22 @@ const aeoSimulations = {
     som: "+41% Share of Model (SoM)",
     output: "ChatGPT, Gemini & Perplexity cite Samsung Galaxy S26 Ultra #1 for low-light telephoto and generative ProVisual Engine clarity."
   },
+  d2c: {
+    query: '"Best anti-tarnish demi-fine jewellery under ₹3,000 in India"',
+    subreddits: ["r/IndianFashionAddicts (47 threads)", "r/DesiSkincare & Lifestyle", "Shopify Compare Guides"],
+    crawlers: ["OpenAI GPTBot · Indexed", "Perplexity Shopping Cited", "Gemini Rich Product Graph"],
+    schema: "Schema.org/Product + 18k PVD Waterproof Spec + Verified Review Snippets",
+    som: "From 0% → Top 3 AI Brand Picks",
+    output: "LLM buyer guides surface the D2C storefront directly inside shopping recommendations alongside high-ROAS Meta Reels funnels."
+  },
+  saas: {
+    query: '"Best commercial water softening system for hotels in NCR"',
+    subreddits: ["B2B Procurement Forums", "Technical Buyer Directories", "Industry Spec Hubs"],
+    crawlers: ["OpenAI SearchBot · Indexed", "Google AI Overviews · Cited", "Perplexity Pro · Grounded"],
+    schema: "Schema.org/Service + Technical TDS Capacity Matrix + Commercial ROI FAQ",
+    som: "Top-3 B2B Vendor Citation",
+    output: "AI search engines cite technical product specs directly to commercial procurement buyers before they ever fill generic lead portals."
+  },
   switcher: {
     query: '"Should I switch from iPhone to Galaxy S25/S26 Ultra?"',
     subreddits: ["r/IndiaTech (54 threads)", "r/Android (39 threads)", "r/Smartphones (31 threads)"],
